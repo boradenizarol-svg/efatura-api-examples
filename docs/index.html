@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>e-Fatura XML okuma örnekleri ve ücretsiz araçlar</title>
+<meta name="description" content="Türk e-Fatura ve e-Arşiv XML dosyalarını (GİB UBL-TR) okuma örnekleri, ücretsiz e-Fatura görüntüleyici, KDV ve tevkifat hesaplama araçları ve GİB kod listeleri.">
+<link rel="canonical" href="https://boradenizarol-svg.github.io/efatura-api-examples/">
+<style>
+:root{--bg:#f6f8f7;--fg:#151a22;--mut:#5d6577;--bd:#dfe6e2;--card:#fff;--brand:#12a150}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1210;--fg:#e9edf3;--mut:#9aa2b4;--bd:#25312a;--card:#141c17;--brand:#3ccf7d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:820px;margin:0 auto;padding:40px 16px 60px}
+h1{font-size:30px;line-height:1.25;margin:0 0 12px}
+h2{font-size:20px;margin:34px 0 10px}
+p{margin:0 0 12px}
+a{color:var(--brand)}
+.lead{color:var(--mut);font-size:17px}
+ul{padding-left:20px;margin:0 0 12px}
+li{margin:4px 0}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px 18px;margin:18px 0}
+code{font-family:ui-monospace,Consolas,monospace;font-size:14px}
+footer{margin-top:44px;color:var(--mut);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<h1>e-Fatura XML okuma örnekleri</h1>
+<p class="lead">Türkiye'deki e-Fatura ve e-Arşiv faturalar, GİB'in UBL-TR standardında XML dosyalarıdır. Bu sayfa, bu dosyaları okumak için kod örneklerini ve kod yazmadan kullanılabilecek ücretsiz araçları bir araya getirir.</p>
+
+<div class="card">
+<p><b>Kod yazmadan:</b> XML ya da ZIP faturayı <a href="https://efaturaoku.site/">ücretsiz e-Fatura XML görüntüleyiciye</a> bırakın. Fatura okunaklı açılır, KDV ve toplamlar kontrol edilir, Excel ya da PDF olarak kaydedilebilir. Dosya tarayıcıda okunur, bir sunucuya yüklenmez.</p>
+</div>
+
+<h2>Ücretsiz araçlar</h2>
+<ul>
+<li><a href="https://efaturaoku.site/">e-Fatura XML görüntüleyici</a>: XML ve ZIP faturaları açma, kontrol etme</li>
+<li><a href="https://efaturaoku.site/e-fatura-excel-donusturme">e-Fatura XML'i Excel'e çevirme</a></li>
+<li><a href="https://efaturaoku.site/e-arsiv-fatura-goruntuleme">e-Arşiv fatura görüntüleme</a></li>
+<li><a href="https://efaturaoku.site/kdv-hesaplama">KDV hesaplama</a> ve <a href="https://efaturaoku.site/kdv-dahil-tutardan-matrah-hesaplama">KDV'den matrah bulma</a></li>
+<li><a href="https://efaturaoku.site/tevkifat-hesaplama">KDV tevkifat hesaplama</a></li>
+<li><a href="https://efaturaoku.site/vkn-dogrulama">VKN / TCKN doğrulama</a> ve <a href="https://efaturaoku.site/iban-dogrulama">IBAN doğrulama</a></li>
+<li><a href="https://efaturaoku.site/tcmb-doviz-kuru-hesaplama">TCMB döviz kuru hesaplama</a></li>
+</ul>
+
+<h2>GİB kod listeleri</h2>
+<p>e-Faturada birçok bilgi kısa kodlarla yazılır. Kodların anlamı ve faturada nerede yazdıkları:</p>
+<ul>
+<li><a href="https://efaturaoku.site/tevkifat-kodlari">Tevkifat kodları ve oranları</a>: örneğin <a href="https://efaturaoku.site/tevkifat-kodlari/624">624 yük taşımacılığı</a>, <a href="https://efaturaoku.site/tevkifat-kodlari/612">612 temizlik hizmeti</a></li>
+<li><a href="https://efaturaoku.site/kdv-istisna-kodlari">KDV istisna kodları</a>: örneğin <a href="https://efaturaoku.site/kdv-istisna-kodlari/301">301 mal ihracatı</a>, <a href="https://efaturaoku.site/kdv-istisna-kodlari/351">351 istisna olmayan diğer</a></li>
+<li><a href="https://efaturaoku.site/vergi-kodlari">Vergi kodları</a>: örneğin <a href="https://efaturaoku.site/vergi-kodlari/0015">0015 KDV</a></li>
+<li><a href="https://efaturaoku.site/olcu-birimi-kodlari">Ölçü birimi kodları</a>: örneğin <a href="https://efaturaoku.site/olcu-birimi-kodlari/C62">C62 adet</a></li>
+</ul>
+
+<h2>Rehberler</h2>
+<ul>
+<li><a href="https://efaturaoku.site/rehber/xml-fatura-nasil-acilir">XML fatura nasıl açılır?</a></li>
+<li><a href="https://efaturaoku.site/rehber/gelen-e-fatura-nasil-kontrol-edilir">Gelen e-fatura nasıl kontrol edilir?</a></li>
+<li><a href="https://efaturaoku.site/rehber/tevkifatli-fatura-nasil-okunur">Tevkifatlı fatura nasıl okunur?</a></li>
+<li><a href="https://efaturaoku.site/e-fatura-xml-nedir">e-Fatura XML (UBL-TR) nedir?</a></li>
+</ul>
+
+<h2>Yazılımdan okumak</h2>
+<p>Faturaları bir yazılımla otomatik işlemek için XML'i JSON olarak döndüren servis istek başına ödemeyle (x402) kullanılabilir; hesap ya da API anahtarı gerekmez. Ayrıntılar: <a href="https://efaturaoku.site/gelistiriciler">geliştirici sayfası</a>.</p>
+<ul>
+<li><a href="https://github.com/boradenizarol-svg/efatura-api-examples/blob/main/examples/x402-client.mjs"><code>examples/x402-client.mjs</code></a>: Node.js örneği</li>
+<li><a href="https://github.com/boradenizarol-svg/efatura-api-examples/blob/main/examples/curl.md"><code>examples/curl.md</code></a>: curl ile ücretsiz örnek çıktı</li>
+<li><a href="https://github.com/boradenizarol-svg/efatura-api-examples/tree/main/examples/mcp"><code>examples/mcp/</code></a>: MCP istemcileri</li>
+<li>Örnek fatura: <a href="https://github.com/boradenizarol-svg/efatura-api-examples/blob/main/samples/ornek-fatura.xml"><code>samples/ornek-fatura.xml</code></a> (uydurma veri)</li>
+</ul>
+
+<footer>
+<p>Kaynak kodu: <a href="https://github.com/boradenizarol-svg/efatura-api-examples">efatura-api-examples</a> (MIT). Araçlar: <a href="https://efaturaoku.site/">efaturaoku.site</a>.</p>
+</footer>
+</main>
+</body>
+</html>

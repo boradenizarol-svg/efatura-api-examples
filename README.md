@@ -29,9 +29,10 @@ Tek tük fatura için koda gerek yok: [efaturaoku.site](https://efaturaoku.site)
 Kod yazmadan, tarayıcıda çalışan araçlar (veriler bilgisayarınızdan çıkmaz):
 
 - [e-Fatura XML görüntüleyici](https://efaturaoku.site/) · [XML'i Excel'e çevirme](https://efaturaoku.site/e-fatura-excel-donusturme) · [e-Arşiv fatura görüntüleme](https://efaturaoku.site/e-arsiv-fatura-goruntuleme)
-- [KDV hesaplama](https://efaturaoku.site/kdv-hesaplama) · [Tevkifat hesaplama](https://efaturaoku.site/tevkifat-hesaplama) · [TCMB döviz kuru hesaplama](https://efaturaoku.site/tcmb-doviz-kuru-hesaplama) · [Tutarı yazıya çevirme](https://efaturaoku.site/tutar-yaziya-cevirme)
+- [KDV hesaplama](https://efaturaoku.site/kdv-hesaplama) · [KDV'den matrah bulma](https://efaturaoku.site/kdv-dahil-tutardan-matrah-hesaplama) · [Tevkifat hesaplama](https://efaturaoku.site/tevkifat-hesaplama) · [TCMB döviz kuru hesaplama](https://efaturaoku.site/tcmb-doviz-kuru-hesaplama) · [Tutarı yazıya çevirme](https://efaturaoku.site/tutar-yaziya-cevirme)
 - [VKN / TCKN doğrulama](https://efaturaoku.site/vkn-dogrulama) · [Toplu VKN kontrolü](https://efaturaoku.site/toplu-vkn-kontrol) · [IBAN doğrulama](https://efaturaoku.site/iban-dogrulama)
 - GİB kod listeleri: [KDV istisna kodları](https://efaturaoku.site/kdv-istisna-kodlari) · [Tevkifat kodları ve oranları](https://efaturaoku.site/tevkifat-kodlari) · [Vergi kodları](https://efaturaoku.site/vergi-kodlari) · [Ölçü birimi kodları](https://efaturaoku.site/olcu-birimi-kodlari)
+- Sık aranan kodlar: [601 yapım işleri](https://efaturaoku.site/tevkifat-kodlari/601) · [612 temizlik](https://efaturaoku.site/tevkifat-kodlari/612) · [624 yük taşımacılığı](https://efaturaoku.site/tevkifat-kodlari/624) · [301 mal ihracatı](https://efaturaoku.site/kdv-istisna-kodlari/301) · [351 istisna olmayan diğer](https://efaturaoku.site/kdv-istisna-kodlari/351) · [0015 KDV](https://efaturaoku.site/vergi-kodlari/0015) · [C62 adet](https://efaturaoku.site/olcu-birimi-kodlari/C62)
 - Rehberler: [XML fatura nasıl açılır?](https://efaturaoku.site/rehber/xml-fatura-nasil-acilir) · [Gelen e-fatura nasıl kontrol edilir?](https://efaturaoku.site/rehber/gelen-e-fatura-nasil-kontrol-edilir) · [Tüm rehberler](https://efaturaoku.site/rehber)
 
 ## Örnekler

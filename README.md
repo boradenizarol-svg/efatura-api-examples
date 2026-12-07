@@ -4,7 +4,7 @@
 
 **Turkish e-invoice (GİB UBL-TR) parser** — free web viewer for people, x402 pay-per-call for software and AI agents (no account, no API key).
 
-🌐 https://efaturaoku.site · 👩‍💻 [Geliştiriciler](https://efaturaoku.site/gelistiriciler) · 📄 [OpenAPI](https://efaturaoku.site/openapi.json) · 🤖 [llms.txt](https://efaturaoku.site/llms.txt) · 🧪 [Ücretsiz örnek çıktı / free demo](https://efaturaoku.site/v1/demo)
+🌐 [e-Fatura Oku (efaturaoku.site)](https://efaturaoku.site) · 👩‍💻 [Geliştiriciler](https://efaturaoku.site/gelistiriciler) · 📄 [OpenAPI](https://efaturaoku.site/openapi.json) · 🤖 [llms.txt](https://efaturaoku.site/llms.txt) · 🧪 [Ücretsiz örnek çıktı / free demo](https://efaturaoku.site/v1/demo)
 
 > Bu depo yalnızca kullanım örneklerini içerir. Servisin kendisi barındırılan (hosted) bir hizmettir.
 > This repository contains usage examples only; the service itself is hosted.

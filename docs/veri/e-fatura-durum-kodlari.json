@@ -1,0 +1,234 @@
+{
+  "kaynak": "Gelir İdaresi Başkanlığı, e-Fatura Uygulaması (Sistem Yanıtı) Şema Yapısı, Ek-2, Versiyon 1.5",
+  "adet": 38,
+  "kodlar": [
+    {
+      "kod": "1000",
+      "mesaj": "ZARF KUYRUGA EKLENDI",
+      "anlam": "Zarf kuyruğa eklendi",
+      "asama": "Kuyrukta ve işleniyor"
+    },
+    {
+      "kod": "1100",
+      "mesaj": "ZARF ISLENIYOR",
+      "anlam": "Zarf işleniyor",
+      "asama": "Kuyrukta ve işleniyor"
+    },
+    {
+      "kod": "1110",
+      "mesaj": "ZIP DOSYASI DEGIL",
+      "anlam": "Gönderilen dosya ZIP değil",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1111",
+      "mesaj": "ZARF ID UZUNLUGU GECERSIZ",
+      "anlam": "Zarf ID uzunluğu geçersiz",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1120",
+      "mesaj": "ZARF ARSIVDEN KOPYALANAMADI",
+      "anlam": "Zarf arşivden kopyalanamadı",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1130",
+      "mesaj": "ZIP ACILAMADI",
+      "anlam": "ZIP dosyası açılamadı",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1131",
+      "mesaj": "ZIP BIR DOSYA ICERMELI",
+      "anlam": "ZIP içinde belge yok",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1132",
+      "mesaj": "XML DOSYASI DEGIL",
+      "anlam": "ZIP içindeki dosya XML değil",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1133",
+      "mesaj": "ZARF ID VE XML DOSYASININ ADI AYNI OLMALI",
+      "anlam": "Zarf ID ile XML dosya adı farklı",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1140",
+      "mesaj": "DOKUMAN AYRISTIRILAMADI",
+      "anlam": "Belge ayrıştırılamadı (XML okunamadı)",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1141",
+      "mesaj": "ZARF ID YOK",
+      "anlam": "Zarf ID'si yok",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1142",
+      "mesaj": "ZARF ID VE ZIP DOSYASI ADI AYNI OLMALI",
+      "anlam": "Zarf ID ile ZIP dosya adı farklı",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1143",
+      "mesaj": "GECERSIZ VERSIYON",
+      "anlam": "Geçersiz versiyon",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1150",
+      "mesaj": "SCHEMATRON KONTROL SONUCU HATALI",
+      "anlam": "Schematron (iş kuralı) kontrolünden geçemedi",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1160",
+      "mesaj": "XML SEMA KONTROLUNDEN GECEMEDI",
+      "anlam": "XML şema kontrolünden geçemedi",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1161",
+      "mesaj": "IMZA SAHIBI TCKN VKN ALINAMADI",
+      "anlam": "İmza sahibinin TCKN/VKN'si alınamadı",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1162",
+      "mesaj": "IMZA KAYDEDILEMEDI",
+      "anlam": "İmza kaydedilemedi",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1163",
+      "mesaj": "GONDERILEN ZARF SISTEMDE DAHA ONCE KAYITLI OLAN BIR FATURAYI ICERMEKTEDIR",
+      "anlam": "Zarftaki fatura sistemde zaten kayıtlı",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1164",
+      "mesaj": "GONDERILEN ZARF SISTEMDE DAHA ONCE KAYITLI OLAN BIR BELGEYI ICERMEKTEDIR",
+      "anlam": "Zarftaki belge sistemde zaten kayıtlı",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1170",
+      "mesaj": "YETKI KONTROL EDILEMEDI",
+      "anlam": "Yetki kontrol edilemedi",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1171",
+      "mesaj": "GONDERICI BIRIM YETKISI YOK",
+      "anlam": "Gönderici birim yetkisi yok",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1172",
+      "mesaj": "POSTA KUTUSU YETKISI YOK",
+      "anlam": "Posta kutusu yetkisi yok",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1175",
+      "mesaj": "IMZA YETKISI KONTROL EDILEMEDI",
+      "anlam": "İmza yetkisi kontrol edilemedi",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1176",
+      "mesaj": "IMZA SAHIBI YETKISIZ",
+      "anlam": "İmza sahibi yetkisiz",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1177",
+      "mesaj": "GECERSIZ IMZA",
+      "anlam": "Geçersiz imza",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1180",
+      "mesaj": "ADRES KONTROL EDILEMEDI",
+      "anlam": "Adres kontrol edilemedi",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1181",
+      "mesaj": "ADRES BULUNAMADI",
+      "anlam": "Adres bulunamadı (VKN/TCKN ile etiket eşleşmiyor)",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1182",
+      "mesaj": "KULLANICI EKLENEMEDI",
+      "anlam": "Kullanıcı eklenemedi",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1183",
+      "mesaj": "KULLANICI SILINEMEDI",
+      "anlam": "Kullanıcı silinemedi",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1190",
+      "mesaj": "SISTEM YANITI HAZIRLANAMADI",
+      "anlam": "Sistem yanıtı hazırlanamadı",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1195",
+      "mesaj": "SISTEM HATASI",
+      "anlam": "Sistem hatası",
+      "asama": "GİB'de işleme hataları (1110–1195)"
+    },
+    {
+      "kod": "1200",
+      "mesaj": "ZARF BASARIYLA ISLENDI",
+      "anlam": "Zarf başarıyla işlendi",
+      "asama": "GİB'de işlendi"
+    },
+    {
+      "kod": "1210",
+      "mesaj": "DOKUMAN BULUNAN ADRESE GONDERILEMEDI",
+      "anlam": "Belge alıcının adresine gönderilemedi (GİB tekrar deniyor)",
+      "asama": "Alıcıya iletim"
+    },
+    {
+      "kod": "1215",
+      "mesaj": "DOKUMAN GONDERIMI BASARISIZ. TEKRAR GONDERME SONLANDI",
+      "anlam": "Gönderim başarısız, yeniden deneme bitti",
+      "asama": "Alıcıya iletim"
+    },
+    {
+      "kod": "1220",
+      "mesaj": "HEDEFTEN SISTEM YANITI GELMEDI",
+      "anlam": "Alıcıdan sistem yanıtı bekleniyor",
+      "asama": "Alıcıya iletim"
+    },
+    {
+      "kod": "1230",
+      "mesaj": "HEDEFTEN SISTEM YANITI BASARISIZ GELDI",
+      "anlam": "Alıcının sistemi başarısız yanıt verdi",
+      "asama": "Alıcıya iletim"
+    },
+    {
+      "kod": "1235",
+      "mesaj": "FATURA IPTAL'E KONU EDILDI",
+      "anlam": "Fatura iptale konu edildi",
+      "asama": "Sonuçlandı"
+    },
+    {
+      "kod": "1300",
+      "mesaj": "BASARIYLA TAMAMLANDI",
+      "anlam": "Başarıyla tamamlandı",
+      "asama": "Sonuçlandı"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "kaynak": "Gelir İdaresi Başkanlığı, UBL-TR Kod Listeleri, Versiyon 1.43, Temmuz 2026",
+  "adet": 29,
+  "kodlar": [
+    {
+      "kod": "0003",
+      "ad": "Gelir Vergisi Stopajı",
+      "kisaltma": "GV STOPAJI"
+    },
+    {
+      "kod": "0011",
+      "ad": "Kurumlar Vergisi Stopajı",
+      "kisaltma": "KV STOPAJI"
+    },
+    {
+      "kod": "0015",
+      "ad": "Gerçek Usulde Katma Değer Vergisi",
+      "kisaltma": "KDV GERCEK"
+    },
+    {
+      "kod": "0021",
+      "ad": "Banka Muameleleri Vergisi",
+      "kisaltma": "BMV"
+    },
+    {
+      "kod": "0022",
+      "ad": "Sigorta Muameleleri Vergisi",
+      "kisaltma": "SMV"
+    },
+    {
+      "kod": "0061",
+      "ad": "Kaynak Kullanımı Destekleme Fonu Kesintisi",
+      "kisaltma": "KKDF KESİNTİ"
+    },
+    {
+      "kod": "0071",
+      "ad": "Petrol ve Doğalgaz Ürünlerine İlişkin Özel Tüketim Vergisi",
+      "kisaltma": "ÖTV 1.LİSTE"
+    },
+    {
+      "kod": "0073",
+      "ad": "Kolalı Gazoz, Alkollü İçecekler ve Tütün Mamullerine İlişkin Özel Tüketim Vergisi",
+      "kisaltma": "ÖTV 3.LİSTE"
+    },
+    {
+      "kod": "0074",
+      "ad": "Dayanıklı Tüketim ve Diğer Mallara İlişkin Özel Tüketim Vergisi",
+      "kisaltma": "ÖTV 4.LİSTE"
+    },
+    {
+      "kod": "0075",
+      "ad": "Alkollü İçeceklere İlişkin Özel Tüketim Vergisi",
+      "kisaltma": "ÖTV 3A LİSTE"
+    },
+    {
+      "kod": "0076",
+      "ad": "Tütün Mamullerine İlişkin Özel Tüketim Vergisi",
+      "kisaltma": "ÖTV 3B LİSTE"
+    },
+    {
+      "kod": "0077",
+      "ad": "Kolalı Gazozlara İlişkin Özel Tüketim Vergisi",
+      "kisaltma": "ÖTV 3C LİSTE"
+    },
+    {
+      "kod": "1047",
+      "ad": "Damga Vergisi",
+      "kisaltma": "DAMGA V"
+    },
+    {
+      "kod": "1048",
+      "ad": "5035 Sayılı Kanuna Göre Damga Vergisi",
+      "kisaltma": "5035SKDAMGAV"
+    },
+    {
+      "kod": "4071",
+      "ad": "Elektrik ve Havagazı Tüketim Vergisi",
+      "kisaltma": "ELK.HAVAGAZ.TÜK.VER."
+    },
+    {
+      "kod": "4080",
+      "ad": "Özel İletişim Vergisi",
+      "kisaltma": "Ö.İLETİŞİM V"
+    },
+    {
+      "kod": "4081",
+      "ad": "5035 Sayılı Kanuna Göre Özel İletişim Vergisi",
+      "kisaltma": "5035ÖZİLETV."
+    },
+    {
+      "kod": "4171",
+      "ad": "Petrol ve Doğalgaz Ürünlerine İlişkin ÖTV Tevkifatı",
+      "kisaltma": "PTR DGZ ÖTV TEVKİFAT"
+    },
+    {
+      "kod": "8001",
+      "ad": "Borsa Tescil Ücreti",
+      "kisaltma": "BORSA TES.ÜC."
+    },
+    {
+      "kod": "8002",
+      "ad": "Enerji Fonu",
+      "kisaltma": "ENERJİ FONU"
+    },
+    {
+      "kod": "8004",
+      "ad": "TRT Payı",
+      "kisaltma": "TRT PAYI"
+    },
+    {
+      "kod": "8005",
+      "ad": "Elektrik Tüketim Vergisi",
+      "kisaltma": "ELK.TÜK.VER."
+    },
+    {
+      "kod": "8006",
+      "ad": "Telsiz Kullanım Ücreti",
+      "kisaltma": "TK KULLANIM"
+    },
+    {
+      "kod": "8007",
+      "ad": "Telsiz Ruhsat Ücreti",
+      "kisaltma": "TK RUHSAT"
+    },
+    {
+      "kod": "8008",
+      "ad": "Çevre Temizlik Vergisi",
+      "kisaltma": "ÇEV. TEM .VER."
+    },
+    {
+      "kod": "9021",
+      "ad": "4961 Banka Sigorta Muameleleri Vergisi",
+      "kisaltma": "4961BANKASMV"
+    },
+    {
+      "kod": "9040",
+      "ad": "Mera Fonu",
+      "kisaltma": "MERA FONU"
+    },
+    {
+      "kod": "9077",
+      "ad": "Motorlu Taşıt Araçlarına İlişkin Özel Tüketim Vergisi (Tescile Tabi Olanlar)",
+      "kisaltma": "ÖTV 2.LİSTE"
+    },
+    {
+      "kod": "9944",
+      "ad": "Belediyelere Ödenen Hal Rüsumu",
+      "kisaltma": "BEL.ÖD.HAL RÜSUM"
+    }
+  ]
+}

@@ -24,6 +24,25 @@ Başarıyla okunan fatura başına **$0.01**, **x402** ile Base ağında USDC ol
 
 Tek tük fatura için koda gerek yok: [efaturaoku.site](https://efaturaoku.site) üzerindeki görüntüleyici ücretsizdir ve dosya bilgisayarınızdan çıkmaz.
 
+## Açık veri: GİB kod listeleri (JSON / CSV)
+
+e-Fatura yazılımlarında kullanabileceğiniz, elle derlenmiş kod listeleri. Dosyalar doğrudan adresinden de okunabilir (CORS açık); CSV'ler Excel'de Türkçe karakterlerle açılır.
+
+| Liste | Kayıt | Dosyalar | Açıklamalı sayfa |
+|---|---|---|---|
+| Tevkifat kodları ve oranları | 52 | [JSON](docs/veri/tevkifat-kodlari.json) · [CSV](docs/veri/tevkifat-kodlari.csv) | [Tevkifat kodları](https://efaturaoku.site/tevkifat-kodlari) |
+| KDV istisna, özel matrah ve ihraç kayıtlı kodları | 112 | [JSON](docs/veri/kdv-istisna-kodlari.json) · [CSV](docs/veri/kdv-istisna-kodlari.csv) | [KDV istisna kodları](https://efaturaoku.site/kdv-istisna-kodlari) |
+| Vergi kodları | 29 | [JSON](docs/veri/vergi-kodlari.json) · [CSV](docs/veri/vergi-kodlari.csv) | [Vergi kodları](https://efaturaoku.site/vergi-kodlari) |
+| Ölçü birimi kodları | 57 | [JSON](docs/veri/olcu-birimi-kodlari.json) · [CSV](docs/veri/olcu-birimi-kodlari.csv) | [Ölçü birimi kodları](https://efaturaoku.site/olcu-birimi-kodlari) |
+| e-Fatura durum (hata) kodları | 38 | [JSON](docs/veri/e-fatura-durum-kodlari.json) · [CSV](docs/veri/e-fatura-durum-kodlari.csv) | [Durum kodları](https://efaturaoku.site/e-fatura-durum-kodlari) |
+
+```js
+const { kodlar } = await (await fetch("https://boradenizarol-svg.github.io/efatura-api-examples/veri/tevkifat-kodlari.json")).json();
+kodlar.find((k) => k.kod === "624").oran; // "2/10"
+```
+
+Kaynak: Gelir İdaresi Başkanlığı'nın yayımladığı kılavuzlar (sürüm bilgisi her JSON dosyasında yazar). Bu resmî bir GİB yayını değildir; güncel metin için GİB belgelerine bakın.
+
 ## Ücretsiz web araçları
 
 Kod yazmadan, tarayıcıda çalışan araçlar (veriler bilgisayarınızdan çıkmaz):

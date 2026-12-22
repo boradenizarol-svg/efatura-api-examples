@@ -1,0 +1,39 @@
+﻿kod,mesaj,anlam,asama
+1000,ZARF KUYRUGA EKLENDI,Zarf kuyruğa eklendi,Kuyrukta ve işleniyor
+1100,ZARF ISLENIYOR,Zarf işleniyor,Kuyrukta ve işleniyor
+1110,ZIP DOSYASI DEGIL,Gönderilen dosya ZIP değil,GİB'de işleme hataları (1110–1195)
+1111,ZARF ID UZUNLUGU GECERSIZ,Zarf ID uzunluğu geçersiz,GİB'de işleme hataları (1110–1195)
+1120,ZARF ARSIVDEN KOPYALANAMADI,Zarf arşivden kopyalanamadı,GİB'de işleme hataları (1110–1195)
+1130,ZIP ACILAMADI,ZIP dosyası açılamadı,GİB'de işleme hataları (1110–1195)
+1131,ZIP BIR DOSYA ICERMELI,ZIP içinde belge yok,GİB'de işleme hataları (1110–1195)
+1132,XML DOSYASI DEGIL,ZIP içindeki dosya XML değil,GİB'de işleme hataları (1110–1195)
+1133,ZARF ID VE XML DOSYASININ ADI AYNI OLMALI,Zarf ID ile XML dosya adı farklı,GİB'de işleme hataları (1110–1195)
+1140,DOKUMAN AYRISTIRILAMADI,Belge ayrıştırılamadı (XML okunamadı),GİB'de işleme hataları (1110–1195)
+1141,ZARF ID YOK,Zarf ID'si yok,GİB'de işleme hataları (1110–1195)
+1142,ZARF ID VE ZIP DOSYASI ADI AYNI OLMALI,Zarf ID ile ZIP dosya adı farklı,GİB'de işleme hataları (1110–1195)
+1143,GECERSIZ VERSIYON,Geçersiz versiyon,GİB'de işleme hataları (1110–1195)
+1150,SCHEMATRON KONTROL SONUCU HATALI,Schematron (iş kuralı) kontrolünden geçemedi,GİB'de işleme hataları (1110–1195)
+1160,XML SEMA KONTROLUNDEN GECEMEDI,XML şema kontrolünden geçemedi,GİB'de işleme hataları (1110–1195)
+1161,IMZA SAHIBI TCKN VKN ALINAMADI,İmza sahibinin TCKN/VKN'si alınamadı,GİB'de işleme hataları (1110–1195)
+1162,IMZA KAYDEDILEMEDI,İmza kaydedilemedi,GİB'de işleme hataları (1110–1195)
+1163,GONDERILEN ZARF SISTEMDE DAHA ONCE KAYITLI OLAN BIR FATURAYI ICERMEKTEDIR,Zarftaki fatura sistemde zaten kayıtlı,GİB'de işleme hataları (1110–1195)
+1164,GONDERILEN ZARF SISTEMDE DAHA ONCE KAYITLI OLAN BIR BELGEYI ICERMEKTEDIR,Zarftaki belge sistemde zaten kayıtlı,GİB'de işleme hataları (1110–1195)
+1170,YETKI KONTROL EDILEMEDI,Yetki kontrol edilemedi,GİB'de işleme hataları (1110–1195)
+1171,GONDERICI BIRIM YETKISI YOK,Gönderici birim yetkisi yok,GİB'de işleme hataları (1110–1195)
+1172,POSTA KUTUSU YETKISI YOK,Posta kutusu yetkisi yok,GİB'de işleme hataları (1110–1195)
+1175,IMZA YETKISI KONTROL EDILEMEDI,İmza yetkisi kontrol edilemedi,GİB'de işleme hataları (1110–1195)
+1176,IMZA SAHIBI YETKISIZ,İmza sahibi yetkisiz,GİB'de işleme hataları (1110–1195)
+1177,GECERSIZ IMZA,Geçersiz imza,GİB'de işleme hataları (1110–1195)
+1180,ADRES KONTROL EDILEMEDI,Adres kontrol edilemedi,GİB'de işleme hataları (1110–1195)
+1181,ADRES BULUNAMADI,Adres bulunamadı (VKN/TCKN ile etiket eşleşmiyor),GİB'de işleme hataları (1110–1195)
+1182,KULLANICI EKLENEMEDI,Kullanıcı eklenemedi,GİB'de işleme hataları (1110–1195)
+1183,KULLANICI SILINEMEDI,Kullanıcı silinemedi,GİB'de işleme hataları (1110–1195)
+1190,SISTEM YANITI HAZIRLANAMADI,Sistem yanıtı hazırlanamadı,GİB'de işleme hataları (1110–1195)
+1195,SISTEM HATASI,Sistem hatası,GİB'de işleme hataları (1110–1195)
+1200,ZARF BASARIYLA ISLENDI,Zarf başarıyla işlendi,GİB'de işlendi
+1210,DOKUMAN BULUNAN ADRESE GONDERILEMEDI,Belge alıcının adresine gönderilemedi (GİB tekrar deniyor),Alıcıya iletim
+1215,DOKUMAN GONDERIMI BASARISIZ. TEKRAR GONDERME SONLANDI,"Gönderim başarısız, yeniden deneme bitti",Alıcıya iletim
+1220,HEDEFTEN SISTEM YANITI GELMEDI,Alıcıdan sistem yanıtı bekleniyor,Alıcıya iletim
+1230,HEDEFTEN SISTEM YANITI BASARISIZ GELDI,Alıcının sistemi başarısız yanıt verdi,Alıcıya iletim
+1235,FATURA IPTAL'E KONU EDILDI,Fatura iptale konu edildi,Sonuçlandı
+1300,BASARIYLA TAMAMLANDI,Başarıyla tamamlandı,Sonuçlandı

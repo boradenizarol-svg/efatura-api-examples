@@ -1,0 +1,58 @@
+﻿kod,ad,kisa,liste
+B32,Kilogram-metre kare,kg·m²,GİB
+C62,Adet (unit),adet,GİB
+CCT,Ton başına taşıma kapasitesi,CCT,GİB
+PR,Çift,çift,GİB
+D30,Brüt kalori değeri,D30,GİB
+D40,Bin litre,bin lt,GİB
+GFI,Fissile izotop gramı,GFI,GİB
+GRM,Gram,g,GİB
+GT,Gross ton,GT,GİB
+CEN,Yüz adet,yüz adet,GİB
+KPO,Kilogram potasyum oksit,kg K₂O,GİB
+MND,Kurutulmuş net ağırlıklı kilogramı,MND,GİB
+3I,Kilogram-adet,kg-adet,GİB
+KFO,Difosfor pentaoksit kilogramı,kg P₂O₅,GİB
+KGM,Kilogram,kg,GİB
+KHY,Hidrojen peroksit kilogramı,kg H₂O₂,GİB
+KMA,Metil aminlerin kilogramı,KMA,GİB
+KNI,Azotun kilogramı,kg N,GİB
+KPH,Kilogram potasyum hidroksit,kg KOH,GİB
+KSD,%90 kuru ürün kilogramı,KSD,GİB
+KSH,Sodyum hidroksit kilogramı,kg NaOH,GİB
+KUR,Uranyum kilogramı,kg U,GİB
+D32,Terawatt saat,TWh,GİB
+GWH,Gigawatt saat,GWh,GİB
+MWH,Megawatt saat (1000 kW·h),MWh,GİB
+KWH,Kilowatt saat,kWh,GİB
+KWT,Kilowatt,kW,GİB
+LPA,Saf alkol litresi,LPA,GİB
+LTR,Litre,lt,GİB
+MTK,Metre kare,m²,GİB
+DMK,Desimetre kare,dm²,GİB
+MTQ,Metre küp,m³,GİB
+MTR,Metre,m,GİB
+NCL,Hücre adedi,hücre,GİB
+CTM,Karat,karat,GİB
+SM3,Standart metreküp,Sm³,GİB
+R9,Bin metre küp,bin m³,GİB
+SET,Set,set,GİB
+T3,Bin adet,bin adet,GİB
+NIU,Uluslararası birim sayısı (Türkiye'de çoğu programda “adet” anlamında kullanılır),adet,UN/ECE Rec. 20
+H87,Parça (piece),parça,UN/ECE Rec. 20
+EA,Her biri (each),adet,UN/ECE Rec. 20
+TNE,Ton (metrik ton),ton,UN/ECE Rec. 20
+BX,Kutu,kutu,UN/ECE Rec. 20
+PK,Paket,paket,UN/ECE Rec. 20
+PA,Paket (packet),paket,UN/ECE Rec. 20
+MLT,Mililitre,ml,UN/ECE Rec. 20
+CMT,Santimetre,cm,UN/ECE Rec. 20
+MMT,Milimetre,mm,UN/ECE Rec. 20
+KTM,Kilometre,km,UN/ECE Rec. 20
+SEC,Saniye,sn,UN/ECE Rec. 20
+MIN,Dakika,dk,UN/ECE Rec. 20
+HUR,Saat,saat,UN/ECE Rec. 20
+DAY,Gün,gün,UN/ECE Rec. 20
+WEE,Hafta,hafta,UN/ECE Rec. 20
+MON,Ay,ay,UN/ECE Rec. 20
+ANN,Yıl,yıl,UN/ECE Rec. 20

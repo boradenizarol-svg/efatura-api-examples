@@ -1,0 +1,348 @@
+{
+  "kaynak": "Gelir İdaresi Başkanlığı, UBL-TR Kod Listeleri, Versiyon 1.43, Temmuz 2026; \"UN/ECE Rec. 20\" satırları GİB listesinde yer almayan, faturalarda sık görülen uluslararası kodlardır",
+  "adet": 57,
+  "kodlar": [
+    {
+      "kod": "B32",
+      "ad": "Kilogram-metre kare",
+      "kisa": "kg·m²",
+      "liste": "GİB"
+    },
+    {
+      "kod": "C62",
+      "ad": "Adet (unit)",
+      "kisa": "adet",
+      "liste": "GİB"
+    },
+    {
+      "kod": "CCT",
+      "ad": "Ton başına taşıma kapasitesi",
+      "kisa": "CCT",
+      "liste": "GİB"
+    },
+    {
+      "kod": "PR",
+      "ad": "Çift",
+      "kisa": "çift",
+      "liste": "GİB"
+    },
+    {
+      "kod": "D30",
+      "ad": "Brüt kalori değeri",
+      "kisa": "D30",
+      "liste": "GİB"
+    },
+    {
+      "kod": "D40",
+      "ad": "Bin litre",
+      "kisa": "bin lt",
+      "liste": "GİB"
+    },
+    {
+      "kod": "GFI",
+      "ad": "Fissile izotop gramı",
+      "kisa": "GFI",
+      "liste": "GİB"
+    },
+    {
+      "kod": "GRM",
+      "ad": "Gram",
+      "kisa": "g",
+      "liste": "GİB"
+    },
+    {
+      "kod": "GT",
+      "ad": "Gross ton",
+      "kisa": "GT",
+      "liste": "GİB"
+    },
+    {
+      "kod": "CEN",
+      "ad": "Yüz adet",
+      "kisa": "yüz adet",
+      "liste": "GİB"
+    },
+    {
+      "kod": "KPO",
+      "ad": "Kilogram potasyum oksit",
+      "kisa": "kg K₂O",
+      "liste": "GİB"
+    },
+    {
+      "kod": "MND",
+      "ad": "Kurutulmuş net ağırlıklı kilogramı",
+      "kisa": "MND",
+      "liste": "GİB"
+    },
+    {
+      "kod": "3I",
+      "ad": "Kilogram-adet",
+      "kisa": "kg-adet",
+      "liste": "GİB"
+    },
+    {
+      "kod": "KFO",
+      "ad": "Difosfor pentaoksit kilogramı",
+      "kisa": "kg P₂O₅",
+      "liste": "GİB"
+    },
+    {
+      "kod": "KGM",
+      "ad": "Kilogram",
+      "kisa": "kg",
+      "liste": "GİB"
+    },
+    {
+      "kod": "KHY",
+      "ad": "Hidrojen peroksit kilogramı",
+      "kisa": "kg H₂O₂",
+      "liste": "GİB"
+    },
+    {
+      "kod": "KMA",
+      "ad": "Metil aminlerin kilogramı",
+      "kisa": "KMA",
+      "liste": "GİB"
+    },
+    {
+      "kod": "KNI",
+      "ad": "Azotun kilogramı",
+      "kisa": "kg N",
+      "liste": "GİB"
+    },
+    {
+      "kod": "KPH",
+      "ad": "Kilogram potasyum hidroksit",
+      "kisa": "kg KOH",
+      "liste": "GİB"
+    },
+    {
+      "kod": "KSD",
+      "ad": "%90 kuru ürün kilogramı",
+      "kisa": "KSD",
+      "liste": "GİB"
+    },
+    {
+      "kod": "KSH",
+      "ad": "Sodyum hidroksit kilogramı",
+      "kisa": "kg NaOH",
+      "liste": "GİB"
+    },
+    {
+      "kod": "KUR",
+      "ad": "Uranyum kilogramı",
+      "kisa": "kg U",
+      "liste": "GİB"
+    },
+    {
+      "kod": "D32",
+      "ad": "Terawatt saat",
+      "kisa": "TWh",
+      "liste": "GİB"
+    },
+    {
+      "kod": "GWH",
+      "ad": "Gigawatt saat",
+      "kisa": "GWh",
+      "liste": "GİB"
+    },
+    {
+      "kod": "MWH",
+      "ad": "Megawatt saat (1000 kW·h)",
+      "kisa": "MWh",
+      "liste": "GİB"
+    },
+    {
+      "kod": "KWH",
+      "ad": "Kilowatt saat",
+      "kisa": "kWh",
+      "liste": "GİB"
+    },
+    {
+      "kod": "KWT",
+      "ad": "Kilowatt",
+      "kisa": "kW",
+      "liste": "GİB"
+    },
+    {
+      "kod": "LPA",
+      "ad": "Saf alkol litresi",
+      "kisa": "LPA",
+      "liste": "GİB"
+    },
+    {
+      "kod": "LTR",
+      "ad": "Litre",
+      "kisa": "lt",
+      "liste": "GİB"
+    },
+    {
+      "kod": "MTK",
+      "ad": "Metre kare",
+      "kisa": "m²",
+      "liste": "GİB"
+    },
+    {
+      "kod": "DMK",
+      "ad": "Desimetre kare",
+      "kisa": "dm²",
+      "liste": "GİB"
+    },
+    {
+      "kod": "MTQ",
+      "ad": "Metre küp",
+      "kisa": "m³",
+      "liste": "GİB"
+    },
+    {
+      "kod": "MTR",
+      "ad": "Metre",
+      "kisa": "m",
+      "liste": "GİB"
+    },
+    {
+      "kod": "NCL",
+      "ad": "Hücre adedi",
+      "kisa": "hücre",
+      "liste": "GİB"
+    },
+    {
+      "kod": "CTM",
+      "ad": "Karat",
+      "kisa": "karat",
+      "liste": "GİB"
+    },
+    {
+      "kod": "SM3",
+      "ad": "Standart metreküp",
+      "kisa": "Sm³",
+      "liste": "GİB"
+    },
+    {
+      "kod": "R9",
+      "ad": "Bin metre küp",
+      "kisa": "bin m³",
+      "liste": "GİB"
+    },
+    {
+      "kod": "SET",
+      "ad": "Set",
+      "kisa": "set",
+      "liste": "GİB"
+    },
+    {
+      "kod": "T3",
+      "ad": "Bin adet",
+      "kisa": "bin adet",
+      "liste": "GİB"
+    },
+    {
+      "kod": "NIU",
+      "ad": "Uluslararası birim sayısı (Türkiye'de çoğu programda “adet” anlamında kullanılır)",
+      "kisa": "adet",
+      "liste": "UN/ECE Rec. 20"
+    },
+    {
+      "kod": "H87",
+      "ad": "Parça (piece)",
+      "kisa": "parça",
+      "liste": "UN/ECE Rec. 20"
+    },
+    {
+      "kod": "EA",
+      "ad": "Her biri (each)",
+      "kisa": "adet",
+      "liste": "UN/ECE Rec. 20"
+    },
+    {
+      "kod": "TNE",
+      "ad": "Ton (metrik ton)",
+      "kisa": "ton",
+      "liste": "UN/ECE Rec. 20"
+    },
+    {
+      "kod": "BX",
+      "ad": "Kutu",
+      "kisa": "kutu",
+      "liste": "UN/ECE Rec. 20"
+    },
+    {
+      "kod": "PK",
+      "ad": "Paket",
+      "kisa": "paket",
+      "liste": "UN/ECE Rec. 20"
+    },
+    {
+      "kod": "PA",
+      "ad": "Paket (packet)",
+      "kisa": "paket",
+      "liste": "UN/ECE Rec. 20"
+    },
+    {
+      "kod": "MLT",
+      "ad": "Mililitre",
+      "kisa": "ml",
+      "liste": "UN/ECE Rec. 20"
+    },
+    {
+      "kod": "CMT",
+      "ad": "Santimetre",
+      "kisa": "cm",
+      "liste": "UN/ECE Rec. 20"
+    },
+    {
+      "kod": "MMT",
+      "ad": "Milimetre",
+      "kisa": "mm",
+      "liste": "UN/ECE Rec. 20"
+    },
+    {
+      "kod": "KTM",
+      "ad": "Kilometre",
+      "kisa": "km",
+      "liste": "UN/ECE Rec. 20"
+    },
+    {
+      "kod": "SEC",
+      "ad": "Saniye",
+      "kisa": "sn",
+      "liste": "UN/ECE Rec. 20"
+    },
+    {
+      "kod": "MIN",
+      "ad": "Dakika",
+      "kisa": "dk",
+      "liste": "UN/ECE Rec. 20"
+    },
+    {
+      "kod": "HUR",
+      "ad": "Saat",
+      "kisa": "saat",
+      "liste": "UN/ECE Rec. 20"
+    },
+    {
+      "kod": "DAY",
+      "ad": "Gün",
+      "kisa": "gün",
+      "liste": "UN/ECE Rec. 20"
+    },
+    {
+      "kod": "WEE",
+      "ad": "Hafta",
+      "kisa": "hafta",
+      "liste": "UN/ECE Rec. 20"
+    },
+    {
+      "kod": "MON",
+      "ad": "Ay",
+      "kisa": "ay",
+      "liste": "UN/ECE Rec. 20"
+    },
+    {
+      "kod": "ANN",
+      "ad": "Yıl",
+      "kisa": "yıl",
+      "liste": "UN/ECE Rec. 20"
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "kaynak": "Gelir İdaresi Başkanlığı, UBL-TR Kod Listeleri, Versiyon 1.43, Temmuz 2026",
+  "adet": 112,
+  "kodlar": [
+    {
+      "kod": "201",
+      "ad": "17/1 Kültür ve Eğitim Amacı Taşıyan İşlemler",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "202",
+      "ad": "17/2-a Sağlık, Çevre ve Sosyal Yardım Amaçlı İşlemler",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "204",
+      "ad": "17/2-c Yabancı Diplomatik Organ ve Hayır Kurumlarının Yapacakları Bağışlarla İlgili Mal ve Hizmet Alışları",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "205",
+      "ad": "17/2-d Taşınmaz Kültür Varlıklarına İlişkin Teslimler ve Mimarlık Hizmetleri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "206",
+      "ad": "17/2-e Mesleki Kuruluşların İşlemleri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "207",
+      "ad": "17/3 Askeri Fabrika, Tersane ve Atölyelerin İşlemleri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "208",
+      "ad": "17/4-c Birleşme, Devir, Dönüşüm ve Bölünme İşlemleri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "209",
+      "ad": "17/4-e Banka ve Sigorta Muameleleri Vergisi Kapsamına Giren İşlemler",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "211",
+      "ad": "17/4-h Zirai Amaçlı Su Teslimleri ile Köy Tüzel Kişiliklerince Yapılan İçme Suyu Teslimleri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "212",
+      "ad": "17/4-ı Serbest Bölgelerde Verilen Hizmetler",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "213",
+      "ad": "17/4-j Boru Hattı ile Yapılan Petrol ve Gaz Taşımacılığı",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "214",
+      "ad": "17/4-k Organize Sanayi Bölgelerindeki Arsa ve İşyeri Teslimleri ile Konut Yapı Kooperatiflerinin Üyelerine Konut Teslimleri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "215",
+      "ad": "17/4-l Varlık Yönetim Şirketlerinin İşlemleri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "216",
+      "ad": "17/4-m Tasarruf Mevduatı Sigorta Fonunun İşlemleri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "217",
+      "ad": "17/4-n Basın Yayın ve Enformasyon Genel Müdürlüğüne Verilen Haber Hizmetleri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "218",
+      "ad": "KDV 17/4-o md. Gümrük Antrepoları, Geçici Depolama Yerleri ile Gümrüklü Sahalarda Vergisiz Satış Yapılan İşyeri, Depo ve Ardiye Gibi Bağımsız Birimlerin Kiralanması",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "219",
+      "ad": "Hazine, Toplu Konut İdaresi Başkanlığı, Belediyeler, İl Özel İdareleri ve Yatırım İzleme ve Koordinasyon Başkanlıklarının İşlemleri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "220",
+      "ad": "17/4-r İki Tam Yıl Süreyle Sahip Olunan Taşınmaz ve İştirak Hisseleri ile 15/7/2023 Tarihinden Önce Kurumların Aktifinde Kayıtlı Taşınmaz Satışı",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "221",
+      "ad": "Geçici 15 Konut Yapı Kooperatifleri, Belediyeler ve Sosyal Güvenlik Kuruluşlarına Verilen İnşaat Taahhüt Hizmeti",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "223",
+      "ad": "Geçici 20/1 Teknoloji Geliştirme Bölgelerinde Yapılan İşlemler",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "225",
+      "ad": "Geçici 23 Milli Eğitim Bakanlığına Yapılan Bilgisayar Bağışları ile İlgili Teslimler",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "226",
+      "ad": "17/2-b Özel Okullar, Üniversite ve Yüksekokullar Tarafından Verilen Bedelsiz Eğitim ve Öğretim Hizmetleri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "227",
+      "ad": "17/2-b Kanunların Gösterdiği Gerek Üzerine Bedelsiz Olarak Yapılan Teslim ve Hizmetler",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "228",
+      "ad": "17/2-b Kanunun (17/1) Maddesinde Sayılan Kurum ve Kuruluşlara Bedelsiz Olarak Yapılan Teslimler",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "229",
+      "ad": "Gıda Bankacılığı Faaliyetinde Bulunan Darülaceze, Dernek ve Vakıflara Bağışlanan Gıda, Temizlik, Giyecek ve Yakacak Maddeleri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "230",
+      "ad": "17/4-g Külçe Altın, Külçe Gümüş ve Kıymetli Taşların Teslimi",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "231",
+      "ad": "17/4-g Metal, Plastik, Lastik, Kauçuk, Kağıt, Cam Hurda ve Atıkların Teslimi",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "232",
+      "ad": "17/4-g Döviz, Para, Damga Pulu, Değerli Kağıtlar, Hisse Senedi ve Tahvil Teslimleri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "233",
+      "ad": "2942 Sayılı Kamulaştırma Kanunu Kapsamında Taşınmazların Kamulaştırmayı Yapan Devlet ve Kamu Tüzel Kişilerine Devri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "234",
+      "ad": "17/4-ş Konut Finansmanı Amacıyla Teminat Gösterilen ve İpotek Konulan Konutların Teslimi",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "235",
+      "ad": "16/1-c Transit ve Gümrük Antrepo Rejimleri ile Geçici Depolama ve Serbest Bölge Hükümlerinin Uygulandığı Malların Teslimi",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "236",
+      "ad": "19/2 Usulüne Göre Yürürlüğe Girmiş Uluslararası Anlaşmalar Kapsamındaki İstisnalar (İade Hakkı Tanınmayan)",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "237",
+      "ad": "17/4-t 5300 Sayılı Kanuna Göre Düzenlenen Ürün Senetlerinin İhtisas/Ticaret Borsaları Aracılığıyla İlk Teslimlerinden Sonraki Teslim",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "238",
+      "ad": "17/4-u Varlıkların Varlık Kiralama Şirketlerine Devri ile Bu Varlıkların Varlık Kiralama Şirketlerince Kiralanması ve Devralınan Kuruma Devri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "239",
+      "ad": "17/4-y Taşınmazların Finansal Kiralama Şirketlerine Devri, Finansal Kiralama Şirketi Tarafından Devredene Kiralanması ve Devri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "240",
+      "ad": "17/4-z Patentli veya Faydalı Model Belgeli Buluşa İlişkin Gayri Maddi Hakların Kiralanması, Devri ve Satışı",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "241",
+      "ad": "TürkAkım Gaz Boru Hattı Projesine İlişkin Anlaşmanın (9/b) Maddesinde Yer Alan Hizmetler",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "242",
+      "ad": "KDV 17/4-ö md. Gümrük Antrepoları, Geçici Depolama Yerleri ile Gümrüklü Sahalarda, İthalat ve İhracat İşlemlerine Konu Mallar ile Transit Rejim Kapsamında İşlem Gören Mallar İçin Verilen Ardiye, Depolama ve Terminal Hizmetleri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "250",
+      "ad": "Diğerleri",
+      "grup": "Kısmi istisna kodları (KDV)"
+    },
+    {
+      "kod": "301",
+      "ad": "11/1-a Mal İhracatı",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "302",
+      "ad": "11/1-a Hizmet İhracatı",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "303",
+      "ad": "11/1-a Roaming Hizmetleri",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "304",
+      "ad": "13/a Deniz, Hava ve Demiryolu Taşıma Araçlarının Teslimi ile İnşa, Tadil, Bakım ve Onarımları",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "305",
+      "ad": "13/b Deniz ve Hava Taşıma Araçları İçin Liman ve Hava Meydanlarında Yapılan Hizmetler",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "306",
+      "ad": "13/c Petrol Aramaları ve Petrol Boru Hatlarının İnşa ve Modernizasyonuna İlişkin Yapılan Teslim ve Hizmetler",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "307",
+      "ad": "13/c Maden Arama, Altın, Gümüş ve Platin Madenleri İçin İşletme, Zenginleştirme ve Rafinaj Faaliyetlerine İlişkin Teslim ve Hizmetler",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "308",
+      "ad": "13/d Teşvikli Yatırım Mallarının Teslimi",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "309",
+      "ad": "13/e Liman ve Hava Meydanlarının İnşası, Yenilenmesi ve Genişletilmesi",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "310",
+      "ad": "13/f Ulusal Güvenlik Amaçlı Teslim ve Hizmetler",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "311",
+      "ad": "14/1 Uluslararası Taşımacılık",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "312",
+      "ad": "15/a Diplomatik Organ ve Misyonlara Yapılan Teslim ve Hizmetler",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "313",
+      "ad": "15/b Uluslararası Kuruluşlara Yapılan Teslim ve Hizmetler",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "314",
+      "ad": "19/2 Usulüne Göre Yürürlüğe Girmiş Uluslararası Anlaşmalar Kapsamındaki İstisnalar",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "315",
+      "ad": "14/3 İhraç Konusu Eşyayı Taşıyan Kamyon, Çekici ve Yarı Römorklara Yapılan Motorin Teslimi",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "316",
+      "ad": "11/1-a Serbest Bölgelerdeki Müşteriler İçin Yapılan Fason Hizmetler",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "317",
+      "ad": "17/4-s Engellilerin Eğitimleri, Meslekleri ve Günlük Yaşamlarına İlişkin Araç-Gereç ve Bilgisayar Programları",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "318",
+      "ad": "Geçici 29 3996 Sayılı Kanuna Göre Yap-İşlet-Devret Modeli Çerçevesinde Gerçekleştirilecek Projeler, 3359 Sayılı Kanuna Göre Kiralama Karşılığı Yaptırılan Sağlık Tesislerine İlişkin Projeler ve 652 Sayılı Kanun Hükmünde Kararnameye Göre Kiralama Karşılığı Yaptırılan Eğitim Öğretim Tesislerine İlişkin Projelere İlişkin Teslim ve Hizmetler",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "319",
+      "ad": "13/g Başbakanlık Merkez Teşkilatına Yapılan Araç Teslimleri",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "320",
+      "ad": "Geçici 16 (6111 sayılı K.) İSMEP Kapsamında İstanbul İl Özel İdaresine Bağlı Olarak Faaliyet Gösteren “İstanbul Proje Koordinasyon Birimi”ne Yapılacak Teslim ve Hizmetler",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "321",
+      "ad": "Geçici 26 Birleşmiş Milletler (BM) ile Kuzey Atlantik Antlaşması Teşkilatı (NATO) Temsilcilikleri ve Bu Teşkilatlara Bağlı Program, Fon ve Özel İhtisas Kuruluşları ile İktisadi İşbirliği ve Kalkınma Teşkilatına (OECD) Resmi Kullanımları İçin Yapılacak Mal Teslimi ve Hizmet İfaları, Bunların Sosyal ve Ekonomik Yardım Amacıyla Bedelsiz Olarak Yapacakları Mal Teslimi ve Hizmet İfaları ile İlgili Bunlara Yapılan Mal Teslimi ve Hizmet İfaları",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "322",
+      "ad": "11/1-a Türkiye'de İkamet Etmeyenlere Özel Fatura ile Yapılan Teslimler (Bavul Ticareti)",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "323",
+      "ad": "13/ğ 5300 Sayılı Kanuna Göre Düzenlenen Ürün Senetlerinin İhtisas/Ticaret Borsaları Aracılığıyla İlk Teslimi",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "324",
+      "ad": "13/h Türkiye Kızılay Derneğine Yapılan Teslim ve Hizmetler ile Türkiye Kızılay Derneğinin Teslim ve Hizmetleri",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "325",
+      "ad": "13/ı Yem Teslimleri",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "326",
+      "ad": "13/ı Gıda, Tarım ve Hayvancılık Bakanlığı Tarafından Tescil Edilmiş Gübrelerin Teslimi",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "327",
+      "ad": "13/ı Gıda, Tarım ve Hayvancılık Bakanlığı Tarafından Tescil Edilmiş Gübrelerin İçeriğinde Bulunan Hammaddelerin Gübre Üreticilerine Teslimi",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "328",
+      "ad": "13/i Konut veya İşyeri Teslimleri",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "329",
+      "ad": "Eğitimde Fırsatları Artırma ve Teknolojiyi İyileştirme Hareketi (FATİH) Projesi Kapsamında Milli Eğitim Bakanlığına Yapılacak Mal Teslimi ve Hizmet İfası",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "330",
+      "ad": "KDV 13/j md. Organize Sanayi Bölgeleri ile Küçük Sanayi Sitelerinin İnşasına İlişkin Teslim ve Hizmetler",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "331",
+      "ad": "KDV 13/m md. Ar-Ge, Yenilik ve Tasarım Faaliyetlerinde Kullanılmak Üzere Yapılan Yeni Makina ve Teçhizat Teslimlerinde İstisna",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "332",
+      "ad": "KDV Geçici 39. md. İmalat Sanayiinde Kullanılmak Üzere Yapılan Yeni Makina ve Teçhizat Teslimlerinde İstisna",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "333",
+      "ad": "KDV 13/k md. Kapsamında Genel ve Özel Bütçeli Kamu İdarelerine, İl Özel İdarelerine, Belediyelere ve Köylere Bağışlanan Tesislerin İnşasına İlişkin İstisna",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "334",
+      "ad": "KDV 13/l md. Kapsamında Yabancılara Verilen Sağlık Hizmetlerinde İstisna",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "335",
+      "ad": "KDV 13/n Basılı Kitap ve Süreli Yayınların Teslimleri",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "336",
+      "ad": "Geçici 46 UEFA Müsabakaları Kapsamında Yapılacak Teslim ve Hizmetler",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "337",
+      "ad": "Türk Akım Gaz Boru Hattı Projesine İlişkin Anlaşmanın (9/h) Maddesi Kapsamındaki Gaz Taşıma Hizmetleri",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "338",
+      "ad": "İmalatçıların Mal İhracatları",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "339",
+      "ad": "İmalat Sanayii ile Turizme Yönelik Yatırım Teşvik Belgesi Kapsamındaki İnşaat İşlerine İlişkin Teslim ve Hizmetler",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "340",
+      "ad": "Elektrik Motorlu Taşıt Araçlarının Geliştirilmesine Yönelik Mühendislik Hizmetleri",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "341",
+      "ad": "Afetzedelere Bağışlanacak Konutların İnşasına İlişkin İstisna",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "342",
+      "ad": "Genel Bütçeli Kamu İdarelerine Bağışlanacak Taşınmazların İnşasına İlişkin İstisna",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "343",
+      "ad": "Genel Bütçeli Kamu İdarelerine Bağışlanacak Konutların Yabancı Devlet Kurum ve Kuruluşlarına Teslimine İlişkin İstisna",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "344",
+      "ad": "13/o Milli Savunma ve İç Güvenlik İhtiyaçlarında Kullanılmak Üzere Taşıt Teslimi",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "350",
+      "ad": "Diğerleri",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "351",
+      "ad": "KDV İstisna Olmayan Diğer",
+      "grup": "Tam istisna kodları (KDV)"
+    },
+    {
+      "kod": "555",
+      "ad": "KDV Oran Kontrolüne Tabi Olmayan Satışlar",
+      "grup": "Diğer işlem türü kodları"
+    },
+    {
+      "kod": "101",
+      "ad": "İhracat İstisnası",
+      "grup": "ÖTV istisna kodları"
+    },
+    {
+      "kod": "102",
+      "ad": "Diplomatik İstisna",
+      "grup": "ÖTV istisna kodları"
+    },
+    {
+      "kod": "103",
+      "ad": "Askeri Amaçlı İstisna",
+      "grup": "ÖTV istisna kodları"
+    },
+    {
+      "kod": "104",
+      "ad": "Petrol Arama Faaliyetlerinde Bulunanlara Yapılan Teslimler",
+      "grup": "ÖTV istisna kodları"
+    },
+    {
+      "kod": "105",
+      "ad": "Uluslararası Anlaşmadan Doğan İstisna",
+      "grup": "ÖTV istisna kodları"
+    },
+    {
+      "kod": "106",
+      "ad": "Diğer İstisnalar",
+      "grup": "ÖTV istisna kodları"
+    },
+    {
+      "kod": "107",
+      "ad": "7/a Maddesi Kapsamında Yapılan Teslimler",
+      "grup": "ÖTV istisna kodları"
+    },
+    {
+      "kod": "108",
+      "ad": "Geçici 5. Madde Kapsamında Yapılan Teslimler",
+      "grup": "ÖTV istisna kodları"
+    },
+    {
+      "kod": "151",
+      "ad": "ÖTV İstisna Olmayan Diğer",
+      "grup": "ÖTV istisna kodları"
+    },
+    {
+      "kod": "001",
+      "ad": "Diplomatik İstisna",
+      "grup": "Konaklama vergisi istisna kodları"
+    },
+    {
+      "kod": "801",
+      "ad": "Milli Piyango, Spor Toto vb. Oyunlar",
+      "grup": "Özel matrah kodları"
+    },
+    {
+      "kod": "802",
+      "ad": "At Yarışları ve Diğer Müşterek Bahis ve Talih Oyunları",
+      "grup": "Özel matrah kodları"
+    },
+    {
+      "kod": "803",
+      "ad": "Profesyonel Sanatçıların Yer Aldığı Gösteriler, Konserler, Profesyonel Sporcuların Katıldığı Sportif Faaliyetler, Maçlar, Yarışlar ve Yarışmalar",
+      "grup": "Özel matrah kodları"
+    },
+    {
+      "kod": "804",
+      "ad": "Gümrük Depolarında ve Müzayede Mahallerinde Yapılan Satışlar",
+      "grup": "Özel matrah kodları"
+    },
+    {
+      "kod": "805",
+      "ad": "Altından Mamul veya Altın İçeren Ziynet Eşyaları ile Sikke Altınların Teslimi",
+      "grup": "Özel matrah kodları"
+    },
+    {
+      "kod": "806",
+      "ad": "Tütün Mamulleri",
+      "grup": "Özel matrah kodları"
+    },
+    {
+      "kod": "807",
+      "ad": "Muzır Neşriyat Kapsamındaki Gazete, Dergi vb. Periyodik Yayınlar",
+      "grup": "Özel matrah kodları"
+    },
+    {
+      "kod": "808",
+      "ad": "Gümüşten Mamul veya Gümüş İçeren Ziynet Eşyaları ile Sikke Gümüşlerin Teslimi",
+      "grup": "Özel matrah kodları"
+    },
+    {
+      "kod": "809",
+      "ad": "Belediyeler Tarafından Yapılan Şehir İçi Yolcu Taşımacılığında Kullanılan Biletlerin ve Kartların Bayiler Tarafından Satışı",
+      "grup": "Özel matrah kodları"
+    },
+    {
+      "kod": "810",
+      "ad": "Ön Ödemeli Elektronik Haberleşme Hizmetleri",
+      "grup": "Özel matrah kodları"
+    },
+    {
+      "kod": "811",
+      "ad": "TŞOF Tarafından Araç Plakaları ile Sürücü Kurslarında Kullanılan Bir Kısım Evrakın Teslimi",
+      "grup": "Özel matrah kodları"
+    },
+    {
+      "kod": "812",
+      "ad": "KDV Uygulanmadan Alınan İkinci El Motorlu Kara Taşıtı veya Taşınmaz Teslimi",
+      "grup": "Özel matrah kodları"
+    },
+    {
+      "kod": "701",
+      "ad": "3065 s. KDV Kanununun 11/1-c md. Kapsamındaki İhraç Kayıtlı Satış",
+      "grup": "İhraç kayıtlı satışlar, DİİB ve geçici kabul rejimi"
+    },
+    {
+      "kod": "702",
+      "ad": "DİİB ve Geçici Kabul Rejimi Kapsamındaki Satışlar",
+      "grup": "İhraç kayıtlı satışlar, DİİB ve geçici kabul rejimi"
+    },
+    {
+      "kod": "703",
+      "ad": "4760 s. ÖTV Kanununun 8/2 md. Kapsamındaki İhraç Kayıtlı Satış",
+      "grup": "İhraç kayıtlı satışlar, DİİB ve geçici kabul rejimi"
+    },
+    {
+      "kod": "704",
+      "ad": "3065 s. KDV Kanununun (11/1-c) Maddesi ve 4760 s. ÖTV Kanununun 8/2 md. Kapsamındaki İhraç Kayıtlı Satış",
+      "grup": "İhraç kayıtlı satışlar, DİİB ve geçici kabul rejimi"
+    }
+  ]
+}

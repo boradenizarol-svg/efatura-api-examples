@@ -1,0 +1,53 @@
+﻿kod,ad,oran,tur
+601,"Yapım İşleri ile Bu İşlerle Birlikte İfa Edilen Mühendislik, Mimarlık ve Etüt-Proje Hizmetleri",4/10,kismi
+602,"Etüt, Plan-Proje, Danışmanlık, Denetim ve Benzeri Hizmetler",9/10,kismi
+603,"Makine, Teçhizat, Demirbaş ve Taşıtlara Ait Tadil, Bakım ve Onarım Hizmetleri",7/10,kismi
+604,Yemek Servis Hizmeti,5/10,kismi
+605,Organizasyon Hizmeti,5/10,kismi
+606,İşgücü Temin Hizmetleri,9/10,kismi
+607,Özel Güvenlik Hizmeti,9/10,kismi
+608,Yapı Denetim Hizmetleri,9/10,kismi
+609,"Fason Olarak Yaptırılan Tekstil ve Konfeksiyon İşleri, Çanta ve Ayakkabı Dikim İşleri ve Bu İşlere Aracılık Hizmetleri",7/10,kismi
+610,Turistik Mağazalara Verilen Müşteri Bulma / Götürme Hizmetleri,9/10,kismi
+611,"Spor Kulüplerinin Yayın, Reklam ve İsim Hakkı Gelirlerine Konu İşlemleri",9/10,kismi
+612,Temizlik Hizmeti,9/10,kismi
+613,Çevre ve Bahçe Bakım Hizmetleri,9/10,kismi
+614,Servis Taşımacılığı Hizmeti,5/10,kismi
+615,Her Türlü Baskı ve Basım Hizmetleri,7/10,kismi
+616,Diğer Hizmetler [KDVGUT (I/C-2.1.3.2.13)],5/10,kismi
+617,Hurda Metalden Elde Edilen Külçe Teslimleri,7/10,kismi
+618,"Hurda Metalden Elde Edilenler Dışındaki Bakır, Çinko, Demir Çelik, Alüminyum ve Kurşun Külçe Teslimleri [KDVGUT (I/C-2.1.3.3.1)]",7/10,kismi
+619,"Bakır, Çinko ve Alüminyum Ürünlerinin Teslimi",7/10,kismi
+620,İstisnadan Vazgeçenlerin Hurda ve Atık Teslimi,7/10,kismi
+621,"Metal, Plastik, Lastik, Kauçuk, Kâğıt ve Cam Hurda ve Atıklardan Elde Edilen Hammadde Teslimi",9/10,kismi
+622,"Pamuk, Tiftik, Yün ve Yapağı ile Ham Post ve Deri Teslimleri",9/10,kismi
+623,Ağaç ve Orman Ürünleri Teslimi,5/10,kismi
+624,Yük Taşımacılığı Hizmeti [KDVGUT (I/C-2.1.3.2.11)],2/10,kismi
+625,Ticari Reklam Hizmetleri [KDVGUT (I/C-2.1.3.2.15)],3/10,kismi
+626,Diğer Teslimler [KDVGUT (I/C-2.1.3.3.7)],2/10,kismi
+627,Demir-Çelik Ürünlerinin Teslimi [KDVGUT (I/C-2.1.3.3.8)],5/10,kismi
+801,"Yapım İşleri ile Bu İşlerle Birlikte İfa Edilen Mühendislik, Mimarlık ve Etüt-Proje Hizmetleri [KDVGUT (I/C-2.1.3.2.1)]",10/10,tam
+802,"Etüt, Plan-Proje, Danışmanlık, Denetim ve Benzeri Hizmetler [KDVGUT (I/C-2.1.3.2.2)]",10/10,tam
+803,"Makine, Teçhizat, Demirbaş ve Taşıtlara Ait Tadil, Bakım ve Onarım Hizmetleri [KDVGUT (I/C-2.1.3.2.3)]",10/10,tam
+804,Yemek Servis Hizmeti [KDVGUT (I/C-2.1.3.2.4)],10/10,tam
+805,Organizasyon Hizmeti [KDVGUT (I/C-2.1.3.2.4)],10/10,tam
+806,İşgücü Temin Hizmetleri [KDVGUT (I/C-2.1.3.2.5)],10/10,tam
+807,Özel Güvenlik Hizmeti [KDVGUT (I/C-2.1.3.2.5)],10/10,tam
+808,Yapı Denetim Hizmetleri [KDVGUT (I/C-2.1.3.2.6)],10/10,tam
+809,"Fason Olarak Yaptırılan Tekstil ve Konfeksiyon İşleri, Çanta ve Ayakkabı Dikim İşleri ve Bu İşlere Aracılık Hizmetleri [KDVGUT (I/C-2.1.3.2.7)]",10/10,tam
+810,Turistik Mağazalara Verilen Müşteri Bulma / Götürme Hizmetleri [KDVGUT (I/C-2.1.3.2.8)],10/10,tam
+811,"Spor Kulüplerinin Yayın, Reklam ve İsim Hakkı Gelirlerine Konu İşlemleri [KDVGUT (I/C-2.1.3.2.9)]",10/10,tam
+812,Temizlik Hizmeti [KDVGUT (I/C-2.1.3.2.10)],10/10,tam
+813,Çevre ve Bahçe Bakım Hizmetleri [KDVGUT (I/C-2.1.3.2.10)],10/10,tam
+814,Servis Taşımacılığı Hizmeti [KDVGUT (I/C-2.1.3.2.11)],10/10,tam
+815,Her Türlü Baskı ve Basım Hizmetleri [KDVGUT (I/C-2.1.3.2.12)],10/10,tam
+816,Hurda Metalden Elde Edilen Külçe Teslimleri [KDVGUT (I/C-2.1.3.3.1)],10/10,tam
+817,"Hurda Metalden Elde Edilenler Dışındaki Bakır, Çinko, Demir Çelik, Alüminyum ve Kurşun Külçe Teslimi [KDVGUT (I/C-2.1.3.3.1)]",10/10,tam
+818,"Bakır, Çinko, Alüminyum ve Kurşun Ürünlerinin Teslimi [KDVGUT (I/C-2.1.3.3.2)]",10/10,tam
+819,İstisnadan Vazgeçenlerin Hurda ve Atık Teslimi [KDVGUT (I/C-2.1.3.3.3)],10/10,tam
+820,"Metal, Plastik, Lastik, Kauçuk, Kâğıt ve Cam Hurda ve Atıklardan Elde Edilen Hammadde Teslimi [KDVGUT (I/C-2.1.3.3.4)]",10/10,tam
+821,"Pamuk, Tiftik, Yün ve Yapağı ile Ham Post ve Deri Teslimleri [KDVGUT (I/C-2.1.3.3.5)]",10/10,tam
+822,Ağaç ve Orman Ürünleri Teslimi [KDVGUT (I/C-2.1.3.3.6)],10/10,tam
+823,Yük Taşımacılığı Hizmeti [KDVGUT (I/C-2.1.3.2.11)],10/10,tam
+824,Ticari Reklam Hizmetleri [KDVGUT (I/C-2.1.3.2.15)],10/10,tam
+825,Demir-Çelik Ürünlerinin Teslimi [KDVGUT (I/C-2.1.3.3.8)],10/10,tam

@@ -1,0 +1,318 @@
+{
+  "kaynak": "Gelir İdaresi Başkanlığı, UBL-TR Kod Listeleri, Versiyon 1.43, Temmuz 2026",
+  "adet": 52,
+  "kodlar": [
+    {
+      "kod": "601",
+      "ad": "Yapım İşleri ile Bu İşlerle Birlikte İfa Edilen Mühendislik, Mimarlık ve Etüt-Proje Hizmetleri",
+      "oran": "4/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "602",
+      "ad": "Etüt, Plan-Proje, Danışmanlık, Denetim ve Benzeri Hizmetler",
+      "oran": "9/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "603",
+      "ad": "Makine, Teçhizat, Demirbaş ve Taşıtlara Ait Tadil, Bakım ve Onarım Hizmetleri",
+      "oran": "7/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "604",
+      "ad": "Yemek Servis Hizmeti",
+      "oran": "5/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "605",
+      "ad": "Organizasyon Hizmeti",
+      "oran": "5/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "606",
+      "ad": "İşgücü Temin Hizmetleri",
+      "oran": "9/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "607",
+      "ad": "Özel Güvenlik Hizmeti",
+      "oran": "9/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "608",
+      "ad": "Yapı Denetim Hizmetleri",
+      "oran": "9/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "609",
+      "ad": "Fason Olarak Yaptırılan Tekstil ve Konfeksiyon İşleri, Çanta ve Ayakkabı Dikim İşleri ve Bu İşlere Aracılık Hizmetleri",
+      "oran": "7/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "610",
+      "ad": "Turistik Mağazalara Verilen Müşteri Bulma / Götürme Hizmetleri",
+      "oran": "9/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "611",
+      "ad": "Spor Kulüplerinin Yayın, Reklam ve İsim Hakkı Gelirlerine Konu İşlemleri",
+      "oran": "9/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "612",
+      "ad": "Temizlik Hizmeti",
+      "oran": "9/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "613",
+      "ad": "Çevre ve Bahçe Bakım Hizmetleri",
+      "oran": "9/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "614",
+      "ad": "Servis Taşımacılığı Hizmeti",
+      "oran": "5/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "615",
+      "ad": "Her Türlü Baskı ve Basım Hizmetleri",
+      "oran": "7/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "616",
+      "ad": "Diğer Hizmetler [KDVGUT (I/C-2.1.3.2.13)]",
+      "oran": "5/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "617",
+      "ad": "Hurda Metalden Elde Edilen Külçe Teslimleri",
+      "oran": "7/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "618",
+      "ad": "Hurda Metalden Elde Edilenler Dışındaki Bakır, Çinko, Demir Çelik, Alüminyum ve Kurşun Külçe Teslimleri [KDVGUT (I/C-2.1.3.3.1)]",
+      "oran": "7/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "619",
+      "ad": "Bakır, Çinko ve Alüminyum Ürünlerinin Teslimi",
+      "oran": "7/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "620",
+      "ad": "İstisnadan Vazgeçenlerin Hurda ve Atık Teslimi",
+      "oran": "7/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "621",
+      "ad": "Metal, Plastik, Lastik, Kauçuk, Kâğıt ve Cam Hurda ve Atıklardan Elde Edilen Hammadde Teslimi",
+      "oran": "9/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "622",
+      "ad": "Pamuk, Tiftik, Yün ve Yapağı ile Ham Post ve Deri Teslimleri",
+      "oran": "9/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "623",
+      "ad": "Ağaç ve Orman Ürünleri Teslimi",
+      "oran": "5/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "624",
+      "ad": "Yük Taşımacılığı Hizmeti [KDVGUT (I/C-2.1.3.2.11)]",
+      "oran": "2/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "625",
+      "ad": "Ticari Reklam Hizmetleri [KDVGUT (I/C-2.1.3.2.15)]",
+      "oran": "3/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "626",
+      "ad": "Diğer Teslimler [KDVGUT (I/C-2.1.3.3.7)]",
+      "oran": "2/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "627",
+      "ad": "Demir-Çelik Ürünlerinin Teslimi [KDVGUT (I/C-2.1.3.3.8)]",
+      "oran": "5/10",
+      "tur": "kismi"
+    },
+    {
+      "kod": "801",
+      "ad": "Yapım İşleri ile Bu İşlerle Birlikte İfa Edilen Mühendislik, Mimarlık ve Etüt-Proje Hizmetleri [KDVGUT (I/C-2.1.3.2.1)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "802",
+      "ad": "Etüt, Plan-Proje, Danışmanlık, Denetim ve Benzeri Hizmetler [KDVGUT (I/C-2.1.3.2.2)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "803",
+      "ad": "Makine, Teçhizat, Demirbaş ve Taşıtlara Ait Tadil, Bakım ve Onarım Hizmetleri [KDVGUT (I/C-2.1.3.2.3)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "804",
+      "ad": "Yemek Servis Hizmeti [KDVGUT (I/C-2.1.3.2.4)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "805",
+      "ad": "Organizasyon Hizmeti [KDVGUT (I/C-2.1.3.2.4)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "806",
+      "ad": "İşgücü Temin Hizmetleri [KDVGUT (I/C-2.1.3.2.5)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "807",
+      "ad": "Özel Güvenlik Hizmeti [KDVGUT (I/C-2.1.3.2.5)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "808",
+      "ad": "Yapı Denetim Hizmetleri [KDVGUT (I/C-2.1.3.2.6)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "809",
+      "ad": "Fason Olarak Yaptırılan Tekstil ve Konfeksiyon İşleri, Çanta ve Ayakkabı Dikim İşleri ve Bu İşlere Aracılık Hizmetleri [KDVGUT (I/C-2.1.3.2.7)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "810",
+      "ad": "Turistik Mağazalara Verilen Müşteri Bulma / Götürme Hizmetleri [KDVGUT (I/C-2.1.3.2.8)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "811",
+      "ad": "Spor Kulüplerinin Yayın, Reklam ve İsim Hakkı Gelirlerine Konu İşlemleri [KDVGUT (I/C-2.1.3.2.9)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "812",
+      "ad": "Temizlik Hizmeti [KDVGUT (I/C-2.1.3.2.10)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "813",
+      "ad": "Çevre ve Bahçe Bakım Hizmetleri [KDVGUT (I/C-2.1.3.2.10)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "814",
+      "ad": "Servis Taşımacılığı Hizmeti [KDVGUT (I/C-2.1.3.2.11)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "815",
+      "ad": "Her Türlü Baskı ve Basım Hizmetleri [KDVGUT (I/C-2.1.3.2.12)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "816",
+      "ad": "Hurda Metalden Elde Edilen Külçe Teslimleri [KDVGUT (I/C-2.1.3.3.1)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "817",
+      "ad": "Hurda Metalden Elde Edilenler Dışındaki Bakır, Çinko, Demir Çelik, Alüminyum ve Kurşun Külçe Teslimi [KDVGUT (I/C-2.1.3.3.1)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "818",
+      "ad": "Bakır, Çinko, Alüminyum ve Kurşun Ürünlerinin Teslimi [KDVGUT (I/C-2.1.3.3.2)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "819",
+      "ad": "İstisnadan Vazgeçenlerin Hurda ve Atık Teslimi [KDVGUT (I/C-2.1.3.3.3)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "820",
+      "ad": "Metal, Plastik, Lastik, Kauçuk, Kâğıt ve Cam Hurda ve Atıklardan Elde Edilen Hammadde Teslimi [KDVGUT (I/C-2.1.3.3.4)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "821",
+      "ad": "Pamuk, Tiftik, Yün ve Yapağı ile Ham Post ve Deri Teslimleri [KDVGUT (I/C-2.1.3.3.5)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "822",
+      "ad": "Ağaç ve Orman Ürünleri Teslimi [KDVGUT (I/C-2.1.3.3.6)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "823",
+      "ad": "Yük Taşımacılığı Hizmeti [KDVGUT (I/C-2.1.3.2.11)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "824",
+      "ad": "Ticari Reklam Hizmetleri [KDVGUT (I/C-2.1.3.2.15)]",
+      "oran": "10/10",
+      "tur": "tam"
+    },
+    {
+      "kod": "825",
+      "ad": "Demir-Çelik Ürünlerinin Teslimi [KDVGUT (I/C-2.1.3.3.8)]",
+      "oran": "10/10",
+      "tur": "tam"
+    }
+  ]
+}
